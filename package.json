@@ -18,6 +18,10 @@
 		"url": "https://github.com/sursaone"
 	},
 	"license": "MIT",
+	"funding": {
+		"type": "opencollective",
+		"url": "https://opencollective.com/bun-pty"
+	},
 	"keywords": [
 		"bun",
 		"bun-runtime",

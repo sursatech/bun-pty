@@ -3,6 +3,7 @@
 [![NPM Version](https://img.shields.io/npm/v/bun-pty.svg)](https://www.npmjs.com/package/bun-pty)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Bun Compatible](https://img.shields.io/badge/Bun-%E2%89%A51.4.0-black)](https://bun.sh)
+[![Donate on Open Collective](https://img.shields.io/badge/Donate-Open%20Collective-7FADF2?logo=opencollective&logoColor=white)](https://opencollective.com/bun-pty)
 
 A cross-platform pseudo-terminal (PTY) implementation for Bun, powered by Rust's portable-pty library and Bun's FFI capabilities.
 
@@ -260,6 +261,10 @@ bun run build
 ## 📚 Documentation
 
 - [CHANGELOG.md](./CHANGELOG.md) - Version history and changes
+
+## 💖 Support
+
+bun-pty is free and MIT-licensed. If it is useful to you or your company, you can [donate on Open Collective](https://opencollective.com/bun-pty), one-time or monthly. Donations help pay for maintenance, builds on every platform and review of contributions, and every expense is public.
 
 ## 📄 License
 
