@@ -38,7 +38,7 @@ bun add bun-pty
 
 ## 🆚 bun-pty or `Bun.Terminal`?
 
-Bun 1.4 has a built-in PTY, [`Bun.Terminal`](https://bun.com/docs/runtime/child-process#terminal-pty-support) (`Bun.spawn({ terminal })`). If you are writing new code and only need Bun's own API, try it first: it needs no native library.
+Since 1.4, Bun has a built-in PTY, [`Bun.Terminal`](https://bun.com/docs/runtime/child-process#terminal-pty-support) (`Bun.spawn({ terminal })`). If you are writing new code and only need Bun's own API, try it first: it needs no native library.
 
 bun-pty is the better fit when you want:
 
