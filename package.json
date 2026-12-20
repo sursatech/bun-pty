@@ -73,9 +73,9 @@
 		"rust-pty/target/release/*.dll"
 	],
 	"devDependencies": {
-		"@types/bun": "1.4.4",
-		"@types/node": "26.6.6",
-		"typescript": "7.0.2"
+		"@types/bun": "1.5.0",
+		"@types/node": "26.6.12",
+		"typescript": "7.1.2"
 	},
 	"publishConfig": {
 		"access": "public"
